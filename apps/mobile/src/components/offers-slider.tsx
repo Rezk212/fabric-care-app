@@ -25,7 +25,7 @@ export function OffersSlider() {
   const [width, setWidth] = useState(0);
   const [index, setIndex] = useState(0);
   const [sharing, setSharing] = useState<SharePayload | null>(null);
-  const scroller = useRef<ScrollView>(null);
+  const scroller = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const touching = useRef(false);
 
   useEffect(() => { void fetchOffers().then(setOffers); }, []);

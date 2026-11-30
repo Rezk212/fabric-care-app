@@ -86,8 +86,8 @@ export default function Stores() {
             {failed ? <Text variant="caption" muted>{t.stores.offline}{errorText ? `\n${errorText}` : ''}</Text> : null}
           </View>
         }
-        ListEmptyComponent={loading ? null : <Text muted>{failed ? t.stores.empty : t.stores.none}</Text>}
-        ListFooterComponent={!failed && data.length ? <Text variant="caption" muted style={{ marginTop: space.md }}>{t.stores.live}</Text> : null}
+        ListEmptyComponent={loading ? undefined : <Text muted>{failed ? t.stores.empty : t.stores.none}</Text>}
+        ListFooterComponent={!failed && data.length ? <Text variant="caption" muted style={{ marginTop: space.md }}>{t.stores.live}</Text> : undefined}
         renderItem={({ item, index }) => (
           <FadeIn delay={Math.min(index, 8) * 40}>
             <Card style={{ gap: space.md }}>

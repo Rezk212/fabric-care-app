@@ -1,6 +1,6 @@
 import { Feather } from '@expo/vector-icons';
 import { Redirect, Tabs } from 'expo-router';
-import { View, type ColorValue } from 'react-native';
+import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useShadow } from '../../components/ui';
 import { useApp } from '../../lib/app-context';
@@ -14,9 +14,9 @@ export default function TabsLayout() {
   const shadow = useShadow(0.9);
   if (backendConfigured && !session) return <Redirect href="/auth" />;
 
-  const icon = (name: IconName) => ({ color, size, focused }: { color: ColorValue; size: number; focused: boolean }) => (
+  const icon = (name: IconName) => ({ color, size, focused }: { color: unknown; size: number; focused: boolean }) => (
     <View style={{ width: 48, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: focused ? colors.primarySoft : 'transparent' }}>
-      <Feather name={name} size={size - 2} color={color} />
+      <Feather name={name} size={size - 2} color={color as string} />
     </View>
   );
 
