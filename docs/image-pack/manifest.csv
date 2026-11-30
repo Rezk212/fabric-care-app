@@ -1,0 +1,82 @@
+phase,file,what_it_shows
+1,tour/shirt.png,a plain button-up shirt
+1,tour/label-details.png,"a clothing product label showing fabric content and size, with abstract lines instead of readable text"
+1,tour/label-washing.png,a clothing care label with generic washing symbols and abstract lines
+1,products/p-detergent-gentle.png,"a generic laundry detergent bottle (liquid), plain, unlabeled (Gentle detergent (sample))"
+1,products/p-delicate-wash.png,"a small generic bottle of delicate-fabric wash, soft pastel colour (Delicate fabric wash (sample))"
+1,products/p-wool-wash.png,"a generic bottle of wool wash, warm beige/amber tint (Wool wash (sample))"
+1,products/p-softener.png,"a generic fabric-softener bottle, lavender tint (Fabric softener (sample))"
+1,products/p-stain.png,"a generic stain-remover spray bottle, coral tint (Stain remover (sample))"
+1,products/p-bleach-white.png,"a generic bleach bottle, light blue tint (Whitening bleach (sample))"
+1,products/p-bleach-oxygen.png,"a generic bleach bottle, light blue tint (Gentle oxygen bleach (sample))"
+1,products/p-colour-protect.png,"a generic colour-care detergent bottle, pink tint (Colour-care detergent (sample))"
+1,products/p-colour-catcher.png,"a generic colour-care detergent bottle, pink tint (Colour-run catcher (sample))"
+1,garments/dishdasha-white.png,White dishdasha / thobe
+1,garments/dishdasha-colour.png,Coloured dishdasha / thobe
+1,garments/abaya.png,Abaya
+1,garments/shayla.png,Shayla
+1,garments/hijab.png,Hijab / headscarf
+1,garments/ghutra.png,Ghutra
+1,garments/kumma.png,Kumma (Omani cap)
+1,garments/mussar.png,Mussar (turban)
+1,garments/bisht.png,Bisht (cloak)
+1,garments/jalabiya.png,Jalabiya / kaftan
+1,garments/women-thobe.png,Embroidered women's thobe
+1,garments/sirwal.png,Sirwal
+1,garments/wizar.png,Wizar
+2,garments/tshirt.png,T-shirt
+2,garments/polo.png,Polo shirt
+2,garments/shirt.png,Shirt
+2,garments/blouse.png,Blouse
+2,garments/sweater.png,Sweater / jumper
+2,garments/cardigan.png,Cardigan
+2,garments/hoodie.png,Hoodie
+2,garments/sweatshirt.png,Sweatshirt
+2,garments/tank-top.png,Tank top
+2,garments/jeans.png,Jeans
+2,garments/trousers.png,Trousers
+2,garments/formal-trousers.png,Dress trousers
+2,garments/shorts.png,Shorts
+2,garments/skirt.png,Skirt
+2,garments/leggings.png,Leggings
+2,garments/joggers.png,Joggers / tracksuit trousers
+2,garments/dress.png,Dress
+2,garments/evening-dress.png,Evening dress
+2,garments/suit-jacket.png,Suit jacket
+2,garments/blazer.png,Blazer
+2,garments/waistcoat.png,Waistcoat
+2,garments/coat.png,Coat
+2,garments/jacket.png,Jacket
+2,garments/down-jacket.png,Down / puffer jacket
+2,garments/raincoat.png,Raincoat
+2,garments/underwear.png,Underwear
+2,garments/bra.png,Bra
+2,garments/socks.png,Socks
+2,garments/undershirt.png,Undershirt
+2,garments/pyjamas.png,Pyjamas
+2,garments/nightgown.png,Nightgown
+2,garments/sportswear.png,Sportswear
+2,garments/swimwear.png,Swimwear
+2,garments/baby-clothes.png,Baby clothes
+2,garments/school-uniform.png,School uniform
+2,garments/kids-clothes.png,Kids' clothes
+2,garments/bed-sheets.png,Bed sheets
+2,garments/duvet-cover.png,Duvet cover
+2,garments/pillowcase.png,Pillowcase
+2,garments/towels.png,Towels
+2,garments/blanket.png,Blanket
+2,garments/curtains.png,Curtains
+2,garments/tablecloth.png,Tablecloth
+2,garments/scarf.png,Scarf
+2,garments/gloves.png,Gloves
+2,garments/cap.png,Cap / hat
+3,stains/coffee-tea.png,a stain on fabric: Coffee or tea
+3,stains/oil-ghee.png,a stain on fabric: Oil or ghee
+3,stains/turmeric.png,a stain on fabric: Turmeric or spices
+3,stains/perfume-oud.png,a stain on fabric: Perfume or oud oil
+3,stains/henna.png,a stain on fabric: Henna
+3,stains/ink.png,a stain on fabric: Ink (pen)
+3,stains/blood.png,a stain on fabric: Blood
+3,stains/sweat.png,a stain on fabric: Sweat and yellowing
+3,stains/makeup.png,a stain on fabric: Makeup
+3,stains/mud-dust.png,a stain on fabric: Mud or dust
