@@ -80,3 +80,51 @@ phase,file,what_it_shows
 3,stains/sweat.png,a stain on fabric: Sweat and yellowing
 3,stains/makeup.png,a stain on fabric: Makeup
 3,stains/mud-dust.png,a stain on fabric: Mud or dust
+4,appliances/front-load.png,"Front-load washer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/top-load-agitator.png,"Top-load washer (agitator), a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/top-load-impeller.png,"Top-load washer (impeller), a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/twin-tub.png,"Twin-tub (semi-automatic) washer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/front-load-compact.png,"Compact front-load washer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/built-in-washer.png,"Built-in washer (fitted in a kitchen cabinet), a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/mini-portable.png,"Mini portable washer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/stacked-tower.png,"Stacked washer and dryer (tower), a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/washer-dryer.png,"Washer-dryer combo, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/vented-dryer.png,"Vented dryer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/condenser-dryer.png,"Condenser dryer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/heat-pump-dryer.png,"Heat-pump dryer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+4,appliances/compact-dryer.png,"Compact dryer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view"
+5,care/det_powder.png,a generic cardboard box of washing powder with a scoop beside it
+5,care/det_liquid.png,a generic liquid detergent bottle with a cap
+5,care/det_capsule.png,a small tub of laundry capsules/pods with three pods beside it
+5,care/det_bio.png,a generic detergent bottle with a small leaf-and-enzyme symbol (no text)
+5,care/det_whites.png,a generic detergent bottle in white and pale blue
+5,care/det_colour.png,a generic detergent bottle with rainbow-coloured drops
+5,care/det_delicate.png,a small soft-pink bottle of delicate wash with a feather symbol
+5,care/det_wool.png,a small beige bottle of wool wash with a wool-skein symbol
+5,care/det_baby.png,a gentle pastel bottle for baby clothes with a simple heart symbol
+5,care/det_bar.png,a rectangular laundry soap bar
+5,care/det_handwash.png,a generic bottle of hand-wash detergent with foam bubbles
+5,care/sof_liquid.png,"a generic fabric-softener bottle, lavender"
+5,care/sof_concentrate.png,"a tall slim concentrated softener bottle, lavender"
+5,care/sof_sheets.png,a box of tumble-dryer sheets with two sheets peeking out
+5,care/sof_beads.png,a jar of scent beads with a few beads spilling out
+5,care/sof_baby.png,a gentle pastel softener bottle for baby clothes with a simple heart symbol
+6,intro/welcome.png,"an illustration for the welcome-tour slide titled 'Welcome to Naqa', one simple object or scene, no text"
+6,intro/photos.png,"an illustration for the welcome-tour slide titled 'Photograph your garment', one simple object or scene, no text"
+6,intro/manual.png,"an illustration for the welcome-tour slide titled 'Or enter it yourself', one simple object or scene, no text"
+6,intro/plan.png,"an illustration for the welcome-tour slide titled 'A clear wash plan', one simple object or scene, no text"
+6,intro/tips.png,"an illustration for the welcome-tour slide titled 'Tips and stains', one simple object or scene, no text"
+6,intro/products.png,"an illustration for the welcome-tour slide titled 'Products that suit your garment', one simple object or scene, no text"
+6,intro/stores.png,"an illustration for the welcome-tour slide titled 'Stores and offers', one simple object or scene, no text"
+6,intro/guide.png,"an illustration for the welcome-tour slide titled 'Care guide', one simple object or scene, no text"
+6,intro/profile.png,"an illustration for the welcome-tour slide titled 'Your machines and clothes', one simple object or scene, no text"
+6,intro/limit.png,"an illustration for the welcome-tour slide titled 'Your daily analyses', one simple object or scene, no text"
+6,intro/settings.png,"an illustration for the welcome-tour slide titled 'You are in control', one simple object or scene, no text"
+6,intro/help.png,"an illustration for the welcome-tour slide titled 'We are always here', one simple object or scene, no text"
+6,states/empty-stores.png,"a map pin with a magnifying glass, for the empty store list"
+6,states/empty-offers.png,"a gift tag with sparkles, for no offers yet"
+6,states/offline.png,"a cloud with a small cross, for no internet connection"
+7,icons/app-icon.png,"the app icon: a white water droplet with a gold wave inside, on a solid blue #2F3FA8 square, no transparency, no text (1024 px)"
+7,icons/splash-icon.png,the same droplet and wave in white and gold on a TRANSPARENT background (1024 px)
+7,icons/android-foreground.png,"the droplet and wave only, centred in the middle 66 percent, on a TRANSPARENT background (1024 px)"
+7,icons/favicon.png,"a very simple droplet with a gold wave, 256 px (256 px)"

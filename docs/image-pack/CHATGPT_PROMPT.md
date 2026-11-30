@@ -1,34 +1,40 @@
 # Prompt to paste into ChatGPT
 
-Copy everything below the line into ChatGPT (use a model that can generate images and run code). Work in the three phases, one phase per message, so nothing is cut.
+Use a ChatGPT model that can generate images and run code. Attach the project ZIP if you want it to read the code, then paste everything below the line. Work one phase per message so nothing is cut.
 
 ---
 
-You are an illustrator. Create a pack of small illustrations for a laundry and fabric-care app called Naqa. Follow these rules for EVERY image:
+You are an illustrator. Create a pack of illustrations for a laundry and fabric-care app called Naqa (Arabic and English, for Oman and the Gulf). If I attached the project ZIP, you may read it only to understand where each picture is used. **Do not change or return any code. Your output is images only.**
 
-**Style**
+**Style (every image)**
 - Flat vector look, simple shapes, soft rounded corners, no outlines heavier than 3 px, no gradients except very subtle ones.
-- Palette: main blue #3347D6, light blue #E4E8FD, soft sky #7FA8E8, warm gold #F2B33D, white, and light greys. Use pastel tints only where noted.
-- One object per image, centred, front or three-quarter view, with generous empty space around it.
-- Plain WHITE background (we will cut it out later). No shadows on the floor, no table, no scenery.
-- Square, 1024 x 1024 px, PNG.
+- Palette: main blue #3347D6, light blue #E4E8FD, soft sky #7FA8E8, deep blue #2F3FA8, warm gold #F2B33D, white and light greys. Pastel tints only where the list says so.
+- One object per image, centred, front or three-quarter view, generous empty space around it.
+- Plain WHITE background (we cut it out later), unless the row says transparent. No floor shadow, no table, no scenery.
+- Square 1024 x 1024 px PNG unless the row gives another size.
 
 **Hard limits**
-- NO text, letters, numbers or logos anywhere. Labels and tags must show abstract lines only.
-- NO brand names, NO real packaging designs, NO trademarks. Products are generic, unlabeled bottles.
+- NO text, letters, numbers or logos anywhere. Labels and tags show abstract lines only.
+- NO brand names, NO real packaging, NO trademarks. Products and appliances are generic and unbranded.
 - NO people, hands or faces.
-- Everything must be original. Do not imitate any existing artist or product.
-- Garments are shown flat on their own (like a laid-out clothing icon), modest and neutral.
+- Everything must be original. Do not imitate any existing artist, product or app.
+- Garments are shown flat on their own, modest and neutral.
 
 **Output**
-- Save each image under EXACTLY the file name and folder in the table below.
-- When a phase is finished, build one ZIP named `naqa-images-phase-N.zip` that keeps the folders (`tour/`, `products/`, `garments/`, `stains/`) and give me the download link.
-- Do not rename anything. Do not skip any row. If a row is unclear, make a sensible choice and tell me at the end.
+- Save each image under EXACTLY the folder and file name in the table.
+- When a phase is done, build one ZIP named `naqa-images-phase-N.zip` that keeps the folders, and give me the download link.
+- Do not rename anything and do not skip any row. If a row is unclear, choose sensibly and tell me at the end.
 
-**Phases** (send me one phase at a time)
-- Phase 1: the 3 `tour/` images, the 9 `products/` images and the Gulf garments (`garments/` rows marked phase 1).
-- Phase 2: all other `garments/` images.
-- Phase 3: the `stains/` images.
+**Phases** (send me one at a time)
+1. `tour/`, `products/` and the Gulf garments in `garments/` marked phase 1.
+2. All other `garments/`.
+3. `stains/`.
+4. `appliances/` (washers and dryers).
+5. `care/` (detergent and softener types).
+6. `intro/` and `states/`.
+7. `icons/` (app icon, splash, Android foreground, favicon).
+
+The tab-bar and button icons inside the app come from a built-in icon set, so no pictures are needed for them.
 
 **The list**
 
@@ -115,3 +121,51 @@ You are an illustrator. Create a pack of small illustrations for a laundry and f
 | 3 | `stains/sweat.png` | a stain on fabric: Sweat and yellowing |
 | 3 | `stains/makeup.png` | a stain on fabric: Makeup |
 | 3 | `stains/mud-dust.png` | a stain on fabric: Mud or dust |
+| 4 | `appliances/front-load.png` | Front-load washer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/top-load-agitator.png` | Top-load washer (agitator), a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/top-load-impeller.png` | Top-load washer (impeller), a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/twin-tub.png` | Twin-tub (semi-automatic) washer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/front-load-compact.png` | Compact front-load washer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/built-in-washer.png` | Built-in washer (fitted in a kitchen cabinet), a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/mini-portable.png` | Mini portable washer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/stacked-tower.png` | Stacked washer and dryer (tower), a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/washer-dryer.png` | Washer-dryer combo, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/vented-dryer.png` | Vented dryer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/condenser-dryer.png` | Condenser dryer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/heat-pump-dryer.png` | Heat-pump dryer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 4 | `appliances/compact-dryer.png` | Compact dryer, a generic home appliance with no brand, no logo and no readable text, front or three-quarter view |
+| 5 | `care/det_powder.png` | a generic cardboard box of washing powder with a scoop beside it |
+| 5 | `care/det_liquid.png` | a generic liquid detergent bottle with a cap |
+| 5 | `care/det_capsule.png` | a small tub of laundry capsules/pods with three pods beside it |
+| 5 | `care/det_bio.png` | a generic detergent bottle with a small leaf-and-enzyme symbol (no text) |
+| 5 | `care/det_whites.png` | a generic detergent bottle in white and pale blue |
+| 5 | `care/det_colour.png` | a generic detergent bottle with rainbow-coloured drops |
+| 5 | `care/det_delicate.png` | a small soft-pink bottle of delicate wash with a feather symbol |
+| 5 | `care/det_wool.png` | a small beige bottle of wool wash with a wool-skein symbol |
+| 5 | `care/det_baby.png` | a gentle pastel bottle for baby clothes with a simple heart symbol |
+| 5 | `care/det_bar.png` | a rectangular laundry soap bar |
+| 5 | `care/det_handwash.png` | a generic bottle of hand-wash detergent with foam bubbles |
+| 5 | `care/sof_liquid.png` | a generic fabric-softener bottle, lavender |
+| 5 | `care/sof_concentrate.png` | a tall slim concentrated softener bottle, lavender |
+| 5 | `care/sof_sheets.png` | a box of tumble-dryer sheets with two sheets peeking out |
+| 5 | `care/sof_beads.png` | a jar of scent beads with a few beads spilling out |
+| 5 | `care/sof_baby.png` | a gentle pastel softener bottle for baby clothes with a simple heart symbol |
+| 6 | `intro/welcome.png` | an illustration for the welcome-tour slide titled 'Welcome to Naqa', one simple object or scene, no text |
+| 6 | `intro/photos.png` | an illustration for the welcome-tour slide titled 'Photograph your garment', one simple object or scene, no text |
+| 6 | `intro/manual.png` | an illustration for the welcome-tour slide titled 'Or enter it yourself', one simple object or scene, no text |
+| 6 | `intro/plan.png` | an illustration for the welcome-tour slide titled 'A clear wash plan', one simple object or scene, no text |
+| 6 | `intro/tips.png` | an illustration for the welcome-tour slide titled 'Tips and stains', one simple object or scene, no text |
+| 6 | `intro/products.png` | an illustration for the welcome-tour slide titled 'Products that suit your garment', one simple object or scene, no text |
+| 6 | `intro/stores.png` | an illustration for the welcome-tour slide titled 'Stores and offers', one simple object or scene, no text |
+| 6 | `intro/guide.png` | an illustration for the welcome-tour slide titled 'Care guide', one simple object or scene, no text |
+| 6 | `intro/profile.png` | an illustration for the welcome-tour slide titled 'Your machines and clothes', one simple object or scene, no text |
+| 6 | `intro/limit.png` | an illustration for the welcome-tour slide titled 'Your daily analyses', one simple object or scene, no text |
+| 6 | `intro/settings.png` | an illustration for the welcome-tour slide titled 'You are in control', one simple object or scene, no text |
+| 6 | `intro/help.png` | an illustration for the welcome-tour slide titled 'We are always here', one simple object or scene, no text |
+| 6 | `states/empty-stores.png` | a map pin with a magnifying glass, for the empty store list |
+| 6 | `states/empty-offers.png` | a gift tag with sparkles, for no offers yet |
+| 6 | `states/offline.png` | a cloud with a small cross, for no internet connection |
+| 7 | `icons/app-icon.png` | the app icon: a white water droplet with a gold wave inside, on a solid blue #2F3FA8 square, no transparency, no text (1024 px) |
+| 7 | `icons/splash-icon.png` | the same droplet and wave in white and gold on a TRANSPARENT background (1024 px) |
+| 7 | `icons/android-foreground.png` | the droplet and wave only, centred in the middle 66 percent, on a TRANSPARENT background (1024 px) |
+| 7 | `icons/favicon.png` | a very simple droplet with a gold wave, 256 px (256 px) |
