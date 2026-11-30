@@ -9,10 +9,10 @@ import { backendConfigured } from '../../lib/supabase';
 type IconName = React.ComponentProps<typeof Feather>['name'];
 
 export default function TabsLayout() {
-  const { t, colors, rtl, session } = useApp();
+  const { t, colors, rtl, session, demo } = useApp();
   const insets = useSafeAreaInsets();
   const shadow = useShadow(0.9);
-  if (backendConfigured && !session) return <Redirect href="/auth" />;
+  if (backendConfigured && !session && !demo) return <Redirect href="/auth" />;
 
   const icon = (name: IconName) => ({ color, size, focused }: { color: unknown; size: number; focused: boolean }) => (
     <View style={{ width: 48, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: focused ? colors.primarySoft : 'transparent' }}>

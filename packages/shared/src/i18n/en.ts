@@ -109,6 +109,9 @@ export const en = {
     server: 'Something went wrong on our side. Please try again.',
   },
   auth: {
+    demo: 'Demo entry (testing only)',
+    demoMode: 'Demo mode',
+    demoHint: 'Testing only: photo analysis needs an account; manual entry and the guide work fully.',
     google: 'Continue with Google',
     or: 'or use your email',
     signInTitle: 'Welcome back',

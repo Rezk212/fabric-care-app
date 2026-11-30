@@ -6,7 +6,7 @@ import { Button, Checkbox, Field, FadeIn, Logo, Row, Screen, Text, TextLink } fr
 import { useApp } from '../lib/app-context';
 
 export default function AuthScreen() {
-  const { t, signIn, signUp, signInWithGoogle, colors, acceptConsent } = useApp();
+  const { t, signIn, signUp, signInWithGoogle, colors, acceptConsent, enterDemo } = useApp();
   const [agree, setAgree] = useState(false);
   const [notify, setNotify] = useState(false);
   const [mode, setMode] = useState<'in' | 'up'>('in');
@@ -68,6 +68,9 @@ export default function AuthScreen() {
           <Button label={mode === 'in' ? t.auth.signIn : t.auth.signUp} onPress={submit} disabled={busy || !email || password.length < 6 || (mode === 'up' && !agree)} />
           <Button variant="quiet" label={mode === 'in' ? t.auth.toSignUp : t.auth.toSignIn}
             onPress={() => { setMode(mode === 'in' ? 'up' : 'in'); setMessage(undefined); }} />
+          {__DEV__ ? (
+            <Button variant="quiet" icon="eye" label={t.auth.demo} onPress={() => { enterDemo(); router.replace('/'); }} />
+          ) : null}
         </View>
       </KeyboardAvoidingView>
     </Screen>

@@ -10,7 +10,7 @@ import { ShareSheet } from '../../components/share-sheet';
 import { appPayload, type SharePayload } from '../../lib/share';
 
 export default function Settings() {
-  const { replayIntro, consent, setNotifications, t, locale, setLocale, place, session, signOut, theme, setTheme, deleteAccount, colors, rtl, washer, dryer } = useApp();
+  const { demo, replayIntro, consent, setNotifications, t, locale, setLocale, place, session, signOut, theme, setTheme, deleteAccount, colors, rtl, washer, dryer } = useApp();
   const [sharing, setSharing] = useState<SharePayload | null>(null);
   const country = countries.find((c) => c.code === place?.countryCode);
   const city = country?.cities.find((c) => c.id === place?.cityId);
@@ -90,6 +90,18 @@ export default function Settings() {
             <Button variant="quiet" label={t.settings.change} onPress={() => router.push('/place')} />
           </Card>
         </FadeIn>
+
+        {demo && !session ? (
+          <FadeIn delay={160}>
+            <Card style={{ gap: space.md }}>
+              <Row><IconBubble name="eye" tone="accent" /><View style={{ flex: 1 }}>
+                <Text weight="semibold">{t.auth.demoMode}</Text>
+                <Text variant="caption" muted>{t.auth.demoHint}</Text>
+              </View></Row>
+              <Button variant="quiet" icon="log-out" label={t.auth.signOut} onPress={async () => { await signOut(); router.replace('/'); }} />
+            </Card>
+          </FadeIn>
+        ) : null}
 
         {session ? (
           <FadeIn delay={160}>

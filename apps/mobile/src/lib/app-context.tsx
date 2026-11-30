@@ -30,6 +30,8 @@ interface Persisted {
   consent?: { version: string; at: string; notifications: boolean };
   /** Onboarding tour: `pending` until watched or skipped. After a skip, each section shows its own guide once. */
   tour: { intro: 'pending' | 'done' | 'skipped'; seen: string[] };
+  /** Test-only entry without an account (offered only while developing in Expo Go). */
+  demo?: boolean;
 }
 // First launch follows the device language (Arabic or English); the user can change it any time.
 const deviceLocale = (): Locale => (getLocales()[0]?.languageCode === 'en' ? 'en' : 'ar');
@@ -45,6 +47,7 @@ interface Ctx extends Persisted {
   signUp: (email: string, password: string, notifications?: boolean) => Promise<AuthResult>;
   signInWithGoogle: () => Promise<AuthResult>;
   signOut: () => Promise<void>;
+  enterDemo: () => void;
   deleteAccount: () => Promise<boolean>;
   setTheme: (t: ThemeChoice) => void;
   acceptConsent: (notifications: boolean) => void;
@@ -131,7 +134,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       const { error: exchangeError } = await supabase!.auth.exchangeCodeForSession(code);
       return exchangeError ? { ok: false, error: 'generic' } : { ok: true };
     },
-    signOut: async () => { await supabase?.auth.signOut(); },
+    signOut: async () => { update({ demo: false }); await supabase?.auth.signOut(); },
+    enterDemo: () => update({ demo: true }),
     deleteAccount: async () => {
       if (!supabase) return false;
       const { data } = await supabase.auth.getSession();
